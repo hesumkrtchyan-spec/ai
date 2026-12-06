@@ -1,0 +1,8 @@
+p= 10
+i= 10
+print(i-p)
+print(p+i)
+print(p//i)
+print(i%p)
+print(p>=i)
+print(p==i)

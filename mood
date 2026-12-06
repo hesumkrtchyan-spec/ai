@@ -1,0 +1,8 @@
+print("Hi user")
+name= input("Please enter your name")
+print("Hi ", name)
+mood= input("Enter your mood")
+if mood== "good":
+    print("User is good")
+else:
+    print("Users mood is unknown")
