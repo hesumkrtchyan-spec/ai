@@ -1,0 +1,29 @@
+name = input("Enter your name: ")
+mood = input("How are you feeling today? happy/sad/tired/stressed/excited: ")
+energy = int(input("Enter your energy level from 1 to 10: "))
+if energy < 4:
+    print("Alert: You have low energy. Rest your body or sleep.")
+if energy >= 6:
+    print("You have enough energy to do something productive today!")
+else:
+    print("Relax or chill. Do something fun.")
+if mood == "happy":
+    advice = "Keep spreading your positivity!"
+elif mood == "sad":
+    advice = "Talk to someone you trust or do something that makes you feel better."
+elif mood == "tired":
+    advice = "Go lay down on your couch, or do something relaxing."
+elif mood == "stressed":
+    advice = "Take deep breaths, and don't worry."
+elif mood == "excited":
+    advice = "Do something that makes you even more excited!"
+else:
+    advice = "Every mood is okay. Take care of yourself today."
+import datetime
+today = datetime.datetime.now()
+print("Mood Advice")
+print("Name:", name)
+print("Mood:", mood)
+print("Energy Level:", energy)
+print("Date and Time:", today)
+print("Advice:", advice)
