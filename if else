@@ -1,0 +1,14 @@
+print("Weather report")
+temp = int(input("Enter the temperature"))
+if temp >=35:
+    print("The weather is extremely hot")
+elif temp<20:
+    print("It is extremely cold")
+elif temp<=30:
+    print("You must have an umbrella")
+else:
+    print("Stay inside")
+
+import datetime
+n= datetime.datetime.now()
+print("Todays temperature is ", temp, "And the date today is", n.date(), "And the time now is", n.time())
