@@ -1,0 +1,6 @@
+def o():
+    print("Hello")
+    print("I am inside the function")
+
+print("I am in the main code")
+o()
