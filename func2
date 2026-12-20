@@ -1,0 +1,14 @@
+def junk():
+    print("I am inside this function")
+junk()
+
+
+def n(name):
+    print("Hey", name)
+n("Hesu")
+
+
+def t(num):
+    num=num+1
+    print(num)
+t(2)

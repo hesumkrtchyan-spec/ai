@@ -1,0 +1,12 @@
+dogs= ["Golden retriever", "Chocolate labrador", "German Shepherd"]
+print(dogs)
+dogs.append("Cane Corso")
+print(dogs)
+dogs.remove("Chocolate labrador")
+print(dogs)
+dogs.pop()
+print(dogs)
+x=input("Enter your dog's name")
+dogs.append(x)
+print(dogs)
+print(len(dogs))
