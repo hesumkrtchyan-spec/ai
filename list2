@@ -1,0 +1,12 @@
+books= ["Don Quixote", "Coraline", "1984", "Dune"]
+print(books)
+books.append("Wonder")
+print(books)
+books.remove("Wonder")
+print(books)
+books.pop()
+print(books)
+a=input("Enter the name of your book")
+books.append(a)
+print(books)
+print(len(books))
