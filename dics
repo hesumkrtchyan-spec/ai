@@ -1,0 +1,4 @@
+details={"name": "Hesu", "agi": "elm"}
+print (details.keys())
+print (details.items())
+print (details["name"])
